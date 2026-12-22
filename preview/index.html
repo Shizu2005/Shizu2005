@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile README — Local Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 24px;
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+    }
+    .toolbar h1 {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      background: #21262d;
+      color: #e6edf3;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button.active {
+      background: #e1141a;
+      border-color: #ff5a5e;
+      color: #fff;
+      font-weight: 600;
+    }
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px;
+      padding: 28px 20px 60px;
+    }
+    .pane {
+      width: 100%;
+      max-width: 960px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #30363d;
+    }
+    .pane-header {
+      padding: 10px 18px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: space-between;
+    }
+    .pane.light {
+      background: #ffffff;
+      color: #1f2328;
+      border-color: #d0d7de;
+    }
+    .pane.light .pane-header {
+      background: #f6f8fa;
+      border-bottom: 1px solid #d0d7de;
+      color: #57606a;
+    }
+    .pane.dark {
+      background: #0d1117;
+      color: #e6edf3;
+      border-color: #30363d;
+    }
+    .pane.dark .pane-header {
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+      color: #8b949e;
+    }
+    /* GitHub README article width is ~896px */
+    .readme-body {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 24px 20px 32px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5%;
+      margin-bottom: 14px;
+    }
+    .row img {
+      display: block;
+      height: auto;
+    }
+    .row.centered {
+      justify-content: center;
+      gap: 1.5%;
+    }
+    .w-100 { width: 100%; }
+    .w-49 { width: 49.2%; }
+    .w-23 { width: 23.8%; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <h1>GitHub Profile README Preview (896px GitHub width)</h1>
+    <div class="controls">
+      <button id="btn-both" class="active">Light + Dark</button>
+      <button id="btn-light">Light only</button>
+      <button id="btn-dark">Dark only</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <section id="pane-light" class="pane light">
+      <div class="pane-header">
+        <span>Light Mode (GitHub Light)</span>
+        <span>README.md · 896px</span>
+      </div>
+      <div class="readme-body" data-mode="light"></div>
+    </section>
+
+    <section id="pane-dark" class="pane dark">
+      <div class="pane-header">
+        <span>Dark Mode (GitHub Dark)</span>
+        <span>README.md · 896px</span>
+      </div>
+      <div class="readme-body" data-mode="dark"></div>
+    </section>
+  </div>
+
+  <script>
+    const cacheBust = Date.now();
+    async function init() {
+      const cfg = await fetch(`/profile/config.json?v=${cacheBust}`).then((r) => r.json());
+      const links = (cfg.links || []).slice(0, 4);
+      const projects = (cfg.projects || []).slice(0, 4);
+
+      function buildStack(mode) {
+        const src = (name) => `/profile/cards/${name}-${mode}.svg?v=${cacheBust}`;
+        const projRow1 = projects
+          .slice(0, 2)
+          .map((p, i) => `<a class="w-49" href="${p.url}" target="_blank" rel="noreferrer"><img class="w-100" src="${src(`project-${i + 1}`)}" alt="${p.name}"></a>`)
+          .join("");
+        const projRow2 = projects
+          .slice(2, 4)
+          .map((p, i) => `<a class="w-49" href="${p.url}" target="_blank" rel="noreferrer"><img class="w-100" src="${src(`project-${i + 3}`)}" alt="${p.name}"></a>`)
+          .join("");
+        const linkRow = links
+          .map((l, i) => `<a class="w-23" href="${l.url}" target="_blank" rel="noreferrer"><img class="w-100" src="${src(`link-${i + 1}`)}" alt="${l.name}"></a>`)
+          .join("");
+
+        return `
+          <div class="row"><img class="w-100" src="${src("header")}" alt="Header card"></div>
+          <div class="row"><img class="w-100" src="${src("about")}" alt="About git log card"></div>
+          <div class="row"><img class="w-100" src="${src("stack")}" alt="Tech stack card"></div>
+          <div class="row">
+            <img class="w-49" src="${src("stats")}" alt="Stats card">
+            <img class="w-49" src="${src("languages")}" alt="Languages card">
+          </div>
+          <div class="row"><img class="w-100" src="${src("streak")}" alt="Contribution streak card"></div>
+          <div class="row"><img class="w-100" src="${src("projects-heading")}" alt="Projects heading"></div>
+          <div class="row">${projRow1}</div>
+          <div class="row">${projRow2}</div>
+          <div class="row centered">${linkRow}</div>
+          <div class="row"><img class="w-100" src="${src("footer")}" alt="Footer card"></div>
+        `;
+      }
+
+      document.querySelectorAll(".readme-body").forEach((el) => {
+        el.innerHTML = buildStack(el.dataset.mode);
+      });
+    }
+    init();
+
+    const paneLight = document.getElementById("pane-light");
+    const paneDark = document.getElementById("pane-dark");
+    const buttons = {
+      both: document.getElementById("btn-both"),
+      light: document.getElementById("btn-light"),
+      dark: document.getElementById("btn-dark")
+    };
+
+    function setView(view) {
+      Object.entries(buttons).forEach(([k, btn]) => btn.classList.toggle("active", k === view));
+      paneLight.classList.toggle("hidden", view === "dark");
+      paneDark.classList.toggle("hidden", view === "light");
+    }
+
+    buttons.both.addEventListener("click", () => setView("both"));
+    buttons.light.addEventListener("click", () => setView("light"));
+    buttons.dark.addEventListener("click", () => setView("dark"));
+  </script>
+</body>
+</html>

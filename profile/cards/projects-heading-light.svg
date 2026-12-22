@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="72" viewBox="0 0 1280 72" role="img" aria-label="Projects — 4 featured repositories">
+  <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAVsABAAAAAACnAAAAUTAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiwbHhxaBmA/U1RBVF4AZBEICohEhxELJAABNgIkA0QEIAWEPgcgDAcbgQjILgbsZuUOHSo0jGW0GY/vgb0xeP75Tv/3maRZ6UyNFHKmxNThTaWUD2zfZ/pAfZmfEL5ogtxdC9ovSCyCJE84TCDzACB7b39UJRQ2MyViEJLh7zzx9z/AO+wqzL8aWxk8Erp6SCRaJi2ihzdLeBVLKolIpATLZommmQb/nr99+vnQPrRXqN0x2Au/fggBQgAAQQhFgBhUnJwDKilSSGf34ARWzAD//x8YoVZrp+y3bd/+FmGATBgDNtRfpnBFpmz45zewnmQ1qxir14JyXmwQZmVGLkxlUQJ6BhiYLx4qkx0UCMZTFJb2D+AZbA7yP/+9Cevfk2IbcsP/Dii5yvuATRCCYEUBYpiAbMrJyyv7Aqwe34aEI+SKY8GEoEgEAAKYAEXMciFQngAodVbxgDwHosdq2hlJep2ZURAhggmwqeazZNW2g6+FWaD47X6ve9+NAs+xCZ5bkDWoMVzkcZkgCjIJ8gggAcQAAMVXz1aHmtLAbwySqsWHJakxalRYQlhcSXRUSMhk4G05epomR58aYIr6zjva8UVRRY0/fHPq+B0RNbA5PL45IDUDMYV1SjTzKKHIcSSqg0jM1Ui1BOkkpJmjHa907c03nU5CqGZSRTvOiOJOkHgUTXr6hSoaq7sdcveEySANLR9BMzJeDYgUqJNMU7M2gzBhVfscim+e6Otp2lVT045XsNdOvX1vmBDNUK8uqthYOcw1k2+9xSHV0IAIJNLgnIcGS910acpz0Ms+HkMlRJa1BTTRlPXAU3I0tOPGYf07pudnBofmpyfvrqt6qb5Cz293WLv3xqe9m76J02ZWw79rdnXVdtvH2iqH7yypKCr9Ei3YWNj03OSd3xzvHOtrjYmRM250vO9YjYppG+vNGapv62q9vDVirW/QO+yX27MpCv1EVbWnreKodjOzTqNuu2+qRruPzpbqXxYc1s790bz2HN3e1dqid+mpQXx43Y3GjV59rL/3JuOm9JBU72fGZ9cxuZ4/527D/OajBkWl3VtR7dEvbq92M3M7Y3Hrl+jVnix9pEnX7RfbI09TYzsD6sP50HYavZ3jcxvem9qKnaMV9R3j4P5Tfm+wYwL3NNTpDOinxt9nVmNT7LODjsHppQ13hiNRb+1sbLB32T0klXojM3zA4dKLC2sas7O+fbtPGw0d7u3ud496cke8fdc7Zv8ryK36Kjfz7Nv7tJnQ0YHewRNTc6zM4YGujmuMa65xXPOh8WFHW/PlBoXh3dn2eRye1rbOunp7Z2vxp31721wd+8+z3TuX/3T+D/c5bqXoZoylphkZGUZa6hhKLhbAQkSTC4MAJqEUmYLTYwRQas0t51hf9IY3/2o1mb4F+OD1269OD3//1Z82/F+kzJg+BywoAAj8VtAHI+T/0nsgeMbItgMHc6Ir1skQ0yxvEuOy+udZ61LM6G8C+AoBIl0EKw/Asj8yYezSCMCEmIOBJ/BHSRdSfEhXCONluolmF9PNFFuiB5FkkGahUCafQAhxDeY9nBLeR1CfcwQqYPDb5LOlzz6fDavmTVu0atmKff0W7Wu3y2fVlj1D/Lb4lTAsWnZgg8+uKYt27Vkd+yqbSqUqVahYb7epcmyFKwarSb92TacX1yo/Mb+D37ZT7T5RjYrKQ7fNRAuzWAXypFG7/NYsml87SXdg3wq/3Vkof09gk7ftaVSmzLLV0cQDc0rNf3u7shM6LXtuoIAJT7n/F1UCIf4R9b+ZzwM=) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPcABAAAAAAB9AAAAOCAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAVBEICoRog3oLFAABNgIkAxQEIAWEJgcgDAcbOAbIngPuahibmVjkhhVju5MWy43i8RC/37czc9+aeNuMSSP9RFRPa3UbIUEJ5qXikUSDZP+/Xv3NinoZwatkpOx8gPU/PWuytEqxUv+X+TfufwBf2P9zNh1dNp3v48RnPDuOU3dzL++2gLoJo8CiAEcBTqzDEs05y9zaY7J7tugRUZIpl44YvupdoBWQQmgUAs1GdcCOHNNaoUQF/wWBZvOG5DWG1l1ZoBJQBcy5Kmt5CerI/aMCTuvlOGsuhCBpYuzwA08dAvDIYdby/99jyp+YmATs4btnIOfzJSYVCqFRolceZuXdPx+iMODinYUYVi30KlCEjE6AQELU52uQNZA/QaKgV75ArwIHgFaNUuUwGTUj63/JSAPzMHfZeaedKlgegntcB2gC3UAL3uE3oEIp5NpLiMnWuu6qyqaOppXGhf2nT7H8vWfPyvc9eQLNew/L9t6H3H1Qvu8RVr77+HF5YZtW0EmElZe7/OZoq2pzOvVkDXtlysEsLPKpKCvL8opf3LKHU6WrzC2CU9lXvvlJnt2g29XCxpq2SGO3YfcDzTbqnssLm6NNc7XRJL+AM+fFfAkzEMLlChJnBSQbcQKhFSRAOYRItFHEWiBxcH48E+dcaYm1POXEobL5+u7a0AbGGxrtNePQSWo4P7y7Gsab5OdwulJi+jypExdCJECIfyKO6IiP0xCi4XwkB93H36oYg7MslXCJKEOVa9mTw78g/DOeA+3H96oIjTMvVirjTw+j/Rt7XX2HI7TzCL9Ai8Bkk+bqLNtbtWFNOMekX58YPLrG0mRr9KZNfIaHnJVH1sXAszWeQrO+saHtEXuzvdGTsvA5/iiCr+RV6j91lQSAQG5W51dZTYFq7q/G/PIDPj08egTw6eX9X3+4utNTPgn1EgR/3staA3/XBhj7RJE1bkpOXZR0tFimYGjyQKPH6vnrikSLfUVUTXjt+wlh1C1IjV5DsWknVObNQ51hcrrerD5G0Kof6jV6DR1aNX9HncpwRlLcggQVyoKYsCUOhLCgEIoagSKWsSAsIUsnKSFpklhSzDI7QkZWWFJCjzlT5sya7XR7gPZMszoH+4txPpT35f0nJZJS1sjMIgQzZ7a8h/WGEKsEvMUoIymCsITSQ2QFJSQpQxkjnrzoKXkntmnTgsIoISsWTVmSFDeNdadnLEflM27/MweE0edhxwoGAA==) format('woff2');}
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@keyframes pSq {
+  0%, 2% { opacity: 0; transform: scale(0.4); }
+  10%, 84% { opacity: 1; transform: scale(1); }
+  92%, 100% { opacity: 0; transform: scale(0.4); }
+}
+.ps { transform-box: fill-box; transform-origin: center; animation: pSq 11s ease-out infinite both; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .rm-show { opacity: 1 !important; transform: none !important; }
+  .rm-line { stroke-dashoffset: 0 !important; }
+}
+
+  </style>
+  <rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+
+  <rect class="ps rm-show" style="animation-delay:0.00s" x="36" y="30" width="12" height="12" rx="2.8" fill="#F1E2DD"/>
+  <rect class="ps rm-show" style="animation-delay:0.08s" x="52" y="30" width="12" height="12" rx="2.8" fill="#F7C6BF"/>
+  <rect class="ps rm-show" style="animation-delay:0.16s" x="68" y="30" width="12" height="12" rx="2.8" fill="#F08A80"/>
+  <rect class="ps rm-show" style="animation-delay:0.24s" x="84" y="30" width="12" height="12" rx="2.8" fill="#E1141A"/>
+  <rect class="ps rm-show" style="animation-delay:0.32s" x="100" y="30" width="12" height="12" rx="2.8" fill="#9A0B10"/>
+  <text x="130" y="41" font-size="15" font-weight="700" fill="#1E0B0C" letter-spacing="1.6">PROJECTS</text>
+  <text x="1244" y="40.5" font-size="13" fill="#7A5E5A" text-anchor="end">4 featured repositories</text>
+
+</svg>

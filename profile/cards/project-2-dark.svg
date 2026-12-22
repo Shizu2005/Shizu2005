@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="208" viewBox="0 0 630 208" role="img" aria-label="Project HSK_BanCuoiCuaCuoi — Event-driven C# desktop management application with structured data workflows. (C#)">
+  <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@keyframes cardFade {
+  0%, 2% { opacity: 0; transform: translateY(6px); }
+  12%, 85% { opacity: 1; transform: translateY(0); }
+  93%, 100% { opacity: 0; transform: translateY(6px); }
+}
+@keyframes sqPop {
+  0%, 2% { opacity: 0; transform: scale(0.35); }
+  11%, 85% { opacity: 1; transform: scale(1); }
+  93%, 100% { opacity: 0; transform: scale(0.35); }
+}
+.cf { animation: cardFade 11.5s ease-out infinite both; }
+.sq { transform-box: fill-box; transform-origin: center; animation: sqPop 11.5s ease-out infinite both; }
+.tg { animation: cardFade 11.5s ease-out infinite both; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .rm-show { opacity: 1 !important; transform: none !important; }
+  .rm-line { stroke-dashoffset: 0 !important; }
+}
+
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="206.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+
+  <!-- Corner Square Ripple -->
+  <rect class="sq rm-show" style="animation-delay:0.12s" x="538" y="30" width="11" height="11" rx="2.5" fill="#5A0D12"/>
+  <rect class="sq rm-show" style="animation-delay:0.19s" x="553" y="30" width="11" height="11" rx="2.5" fill="#9A1218"/>
+  <rect class="sq rm-show" style="animation-delay:0.26s" x="568" y="30" width="11" height="11" rx="2.5" fill="#E1141A"/>
+  <rect class="sq rm-show" style="animation-delay:0.33s" x="583" y="30" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+
+  <!-- Repo Title -->
+  <g class="cf rm-show" style="animation-delay:0.12s">
+    <rect x="32" y="29" width="12" height="12" rx="3" fill="#FF5A5E"/>
+    <text x="54" y="40" font-size="18" font-weight="700" fill="#FBF3EC">HSK_BanCuoiCuaCuoi</text>
+  </g>
+
+  <!-- Description -->
+  <g class="cf rm-show" style="animation-delay:0.24s">
+    <text x="32" y="84" font-size="14" fill="#A98F8B">Event-driven C# desktop management application with structured</text>
+    <text x="32" y="108" font-size="14" fill="#A98F8B">data workflows.</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="32" y1="136" x2="598" y2="136" stroke="#2E1A1C" stroke-width="1"/>
+
+  <!-- Language & Tags -->
+  <g class="cf rm-show" style="animation-delay:0.32s">
+    <rect x="32" y="158" width="11" height="11" rx="3" fill="#FF5A5E"/>
+    <text x="50" y="168" font-size="13" font-weight="700" fill="#FBF3EC">C#</text>
+  </g>
+  
+      <g class="tg rm-show" style="animation-delay:0.48s">
+        <rect x="517.6" y="152" width="80.4" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="557.8" y="168" font-size="11.5" fill="#A98F8B" text-anchor="middle">#desktop</text>
+      </g>
+  
+      <g class="tg rm-show" style="animation-delay:0.41s">
+        <rect x="437.0" y="152" width="72.6" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="473.3" y="168" font-size="11.5" fill="#A98F8B" text-anchor="middle">#dotnet</text>
+      </g>
+  
+      <g class="tg rm-show" style="animation-delay:0.34s">
+        <rect x="356.4" y="152" width="72.6" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="392.7" y="168" font-size="11.5" fill="#A98F8B" text-anchor="middle">#csharp</text>
+      </g>
+
+</svg>

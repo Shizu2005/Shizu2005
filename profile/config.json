@@ -1,0 +1,109 @@
+{
+  "username": "Shizu2005",
+  "headerName": "Izumi",
+  "role": "System Engineer",
+  "location": "Hà Nội, Dương Hòa",
+  "photo": "profile/avatar.png",
+  "about": [
+    {
+      "message": "feat: building resilient infrastructure & automation tools",
+      "date": "today"
+    },
+    {
+      "message": "learn: diving deeper into Linux internals, networking & observability",
+      "date": "this week"
+    },
+    {
+      "message": "ship: deployed automated monitoring & container pipelines",
+      "date": "last month"
+    },
+    {
+      "message": "init: started engineering systems and writing production code",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "Terraform", "icon": "terraform" },
+    { "name": "Ansible", "icon": "ansible" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Go", "icon": "go" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Prometheus", "icon": "prometheus" },
+    { "name": "Grafana", "icon": "grafana" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "antigravity-mobile",
+      "url": "https://github.com/Shizu2005/antigravity-mobile",
+      "description": "Interactive iOS PWA prototype crafted with smooth mobile UI patterns.",
+      "language": "HTML",
+      "tags": ["pwa", "mobile", "ui"]
+    },
+    {
+      "name": "HSK_BanCuoiCuaCuoi",
+      "url": "https://github.com/Shizu2005/HSK_BanCuoiCuaCuoi",
+      "description": "Event-driven C# desktop management application with structured data workflows.",
+      "language": "C#",
+      "tags": ["csharp", "dotnet", "desktop"]
+    },
+    {
+      "name": "BTL_BanQuanAo",
+      "url": "https://github.com/Shizu2005/BTL_BanQuanAo",
+      "description": "Retail inventory and order management system built in C# and SQL.",
+      "language": "C#",
+      "tags": ["csharp", "retail", "sql"]
+    },
+    {
+      "name": "Shizu2005",
+      "url": "https://github.com/Shizu2005/Shizu2005",
+      "description": "Animated square-grid GitHub profile README powered by Node.js and SVG.",
+      "language": "JavaScript",
+      "tags": ["svg", "github-actions", "nodejs"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Facebook",
+      "handle": "@IzmShir",
+      "url": "https://www.facebook.com/IzmShir",
+      "icon": "facebook"
+    },
+    {
+      "name": "GitHub",
+      "handle": "Shizu2005",
+      "url": "https://github.com/Shizu2005",
+      "icon": "github"
+    },
+    {
+      "name": "Email",
+      "handle": "thanh11345123@gmail.com",
+      "url": "mailto:thanh11345123@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
